@@ -4,11 +4,11 @@ duration: 120
 nodes:
   node14:
     container:
-      image: YOUR_DOCKERHUB_USERNAME/cxlb-smoketest:latest
+      image: /cxlb-smoketest:latest
       command: bash -lc "python3 /app/rx.py"
     passive: true
 
   node16:
     container:
-      image: YOUR_DOCKERHUB_USERNAME/cxlb-smoketest:latest
+      image: /cxlb-smoketest:latest
       command: bash -lc 'sleep 5; python3 /app/tx.py'
